@@ -1,0 +1,56 @@
+____________________________________________________________________
+
+Super Moves:
+
+Snake Bite:
+D, DF, F, D, DF, F, (x, y or z)
+(x+y) . (y+z) . (x+z) MAX Version
+
+Tornado Slash:
+D, DB, B, D, DB, B, (x, y or z)
+(x+y) . (y+z) . (x+z) MAX Version
+
+|--------------------------------------------|
+
+Shred Apart:
+D, DF, F, D, DF, F, (a, b or c)
+(a+b) . (b+c) . (a+b) MAX Version
+
+Chaos Punishment: (LVL 3)
+D, DB, B, D, DB, B, (a+b) . (b+c) . (a+c)
+
+____________________________________________________________________
+
+Special Moves:
+
+Blade Extend:
+D, DF, F, (x, y or z)
+(x+y) . (y+z) . (x+z) for EX version
+
+Spin Slash:
+D, DB, B, (x, y or z)
+(x+y) . (y+z) . (x+z) for EX version
+
+Sky Strike:
+F, D, DF, (x, y or z)
+(x+y) . (y+z) . (x+z) for EX version
+
+Whip Slash:
+B, D, DB, (x, y or z)
+(x+y) . (y+z) . (x+z) for EX version
+
+|--------------------------------------------|
+
+Snake Slash:
+D, DF, F, (a, b or c)
+(a+b) . (b+c) . (a+c) for EX version
+
+Arc Strike:
+D, DB, B, (a, b or c)
+(a+b) . (b+c) . (a+c) for EX version
+
+Rising Blade:
+F, D, DF, (a, b or c)
+(a+b) . (b+c) . (a+c) for EX version
+
+____________________________________________________________________
